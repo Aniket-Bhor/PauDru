@@ -1,0 +1,294 @@
+{
+  "theme": {
+    "gold": "#FDB913",
+    "black": "#0D0B09",
+    "cream": "#F5F0E8",
+    "white": "#FFFFFF",
+    "muted": "#5A554E",
+    "headingFont": "Inter",
+    "bodyFont": "Inter"
+  },
+  "effects": {
+    "allAnimations": true,
+    "lightSweep": true,
+    "parallax": true,
+    "particles": true,
+    "stars": true,
+    "smokeSteam": true,
+    "clouds": true,
+    "sparkleTrail": true
+  },
+  "navbar": {
+    "visible": true,
+    "brandMain": "Pau",
+    "brandGold": "Dru",
+    "brandSub": "ADVERTISING AGENCY",
+    "links": [
+      {
+        "label": "Home",
+        "href": "#hero"
+      },
+      {
+        "label": "About",
+        "href": "#stats"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "#portfolio"
+      },
+      {
+        "label": "Reviews",
+        "href": "#reviews"
+      },
+      {
+        "label": "Contact",
+        "href": "#cta"
+      }
+    ],
+    "ctaText": "Let's Talk",
+    "ctaLink": "#cta"
+  },
+  "hero": {
+    "visible": true,
+    "label": "CREATE • SHOOT • PROMOTE",
+    "line1": "Ideas That",
+    "line2": "Make an",
+    "goldWord": "Impact.",
+    "description": "A full-service advertising agency for brands that want to grow, connect and stand out in the digital world.",
+    "primaryBtnText": "Explore Our Work",
+    "primaryBtnLink": "#portfolio",
+    "secondaryBtnText": "Watch Showreel",
+    "handwrittenText": "Dream\nPlan\nCreate",
+    "backgroundImage": "/images/hero-videographer.webp",
+    "showreelLabel": "2026 AGENCY SHOWREEL",
+    "showreelTitle": "Crafting Stories That",
+    "showreelGoldWord": "Perform.",
+    "showreelDescription": "150+ brand films, commercials & digital campaigns delivered across India and global markets.",
+    "showreelVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  "services": {
+    "visible": true,
+    "label": "OUR SERVICES",
+    "heading": "What We",
+    "goldWord": "Do?",
+    "description": "From concept to campaign — we craft creativity that performs.",
+    "ctaText": "View All Services",
+    "ctaLink": "#portfolio",
+    "items": [
+      {
+        "title": "Photography & Videography",
+        "subtitle": "Capture. Create. Inspire.",
+        "image": "/images/service-photo.webp",
+        "iconType": "camera"
+      },
+      {
+        "title": "Graphic Design",
+        "subtitle": "Design with Purpose.",
+        "image": "/images/service-design.webp",
+        "iconType": "pen"
+      },
+      {
+        "title": "Social Media Marketing",
+        "subtitle": "Grow. Engage. Convert.",
+        "image": "/images/service-social.webp",
+        "iconType": "chart"
+      },
+      {
+        "title": "Ad Films & Commercials",
+        "subtitle": "Tell Your Story Better.",
+        "image": "/images/service-commercial.webp",
+        "iconType": "clapper"
+      },
+      {
+        "title": "Brand Strategy",
+        "subtitle": "Build a Stronger Brand.",
+        "image": "/images/service-strategy.webp",
+        "iconType": "megaphone"
+      }
+    ]
+  },
+  "portfolio": {
+    "visible": true,
+    "label": "OUR PORTFOLIO",
+    "heading": "Our Recent",
+    "goldWord": "Work",
+    "ctaText": "Explore More Projects",
+    "ctaLink": "#cta",
+    "items": [
+      {
+        "title": "KS Perfume",
+        "category": "Brand Film | Product Shoot",
+        "image": "/images/portfolio-perfume.webp",
+        "fx": "perfume"
+      },
+      {
+        "title": "Dream Bigger",
+        "category": "Advertising Campaign",
+        "image": "/images/portfolio-billboard.webp",
+        "fx": "billboard"
+      },
+      {
+        "title": "Cafe Nova",
+        "category": "Social Media Content",
+        "image": "/images/portfolio-cafe.webp",
+        "fx": "coffee"
+      },
+      {
+        "title": "Urban Style",
+        "category": "Fashion Film",
+        "image": "/images/portfolio-fashion.webp",
+        "fx": "none"
+      },
+      {
+        "title": "Sound More",
+        "category": "Product Shoot",
+        "image": "/images/portfolio-headphones.webp",
+        "fx": "waveform"
+      }
+    ]
+  },
+  "reviews": {
+    "visible": true,
+    "label": "CLIENT REVIEWS",
+    "heading": "What Our Clients",
+    "goldWord": "Say",
+    "items": [
+      {
+        "quote": "PauDru turned our vision into a powerful brand story. Truly professional!",
+        "name": "Rohit Sharma",
+        "role": "Founder, KS Perfume",
+        "image": "/images/review-rohit.webp",
+        "stars": 5
+      },
+      {
+        "quote": "Creative, reliable and super professional. Our social media growth is real!",
+        "name": "Sneha Iyer",
+        "role": "Marketing Head, Trendz Store",
+        "image": "/images/review-sneha.webp",
+        "stars": 5
+      },
+      {
+        "quote": "Amazing work! Great team that understands the vision.",
+        "name": "Amit Verma",
+        "role": "Business Owner",
+        "image": "/images/review-amit.webp",
+        "stars": 5
+      }
+    ]
+  },
+  "stats": {
+    "visible": true,
+    "backgroundImage": "/images/stats-lens.webp",
+    "items": [
+      {
+        "value": 150,
+        "suffix": "+",
+        "label": "Projects Delivered",
+        "iconType": "rocket"
+      },
+      {
+        "value": 80,
+        "suffix": "+",
+        "label": "Happy Clients",
+        "iconType": "people"
+      },
+      {
+        "value": 30,
+        "suffix": "M+",
+        "label": "Content Views",
+        "iconType": "play"
+      },
+      {
+        "value": 100,
+        "suffix": "%",
+        "label": "Client Satisfaction",
+        "iconType": "trophy"
+      }
+    ]
+  },
+  "cta": {
+    "visible": true,
+    "label": "LET'S WORK TOGETHER",
+    "heading": "Ready to Grow",
+    "goldWord": "Your Brand?",
+    "description": "Let's create something extraordinary together.",
+    "buttonText": "Get In Touch",
+    "buttonLink": "mailto:hello@paudru.com",
+    "backgroundImage": "/images/cta-skyscraper.webp",
+    "socials": [
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://youtube.com"
+      },
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com"
+      }
+    ]
+  },
+  "footer": {
+    "visible": true,
+    "brandMain": "Pau",
+    "brandGold": "Dru",
+    "brandSub": "ADVERTISING AGENCY",
+    "links": [
+      {
+        "label": "Home",
+        "href": "#hero"
+      },
+      {
+        "label": "About",
+        "href": "#stats"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "#portfolio"
+      },
+      {
+        "label": "Reviews",
+        "href": "#reviews"
+      },
+      {
+        "label": "Contact",
+        "href": "#cta"
+      }
+    ],
+    "copyright": "© 2026 PauDru. All rights reserved."
+  },
+  "sectionOrder": [
+    "hero",
+    "services",
+    "portfolio",
+    "reviews",
+    "stats",
+    "cta"
+  ],
+  "settings": {
+    "pageTitle": "PauDru — Advertising Agency | Create • Shoot • Promote",
+    "metaDescription": "PauDru is a full-service advertising agency for brands that want to grow, connect and stand out in the digital world.",
+    "logo": "",
+    "favicon": "",
+    "whatsappEnabled": true,
+    "whatsappNumber": "+91 98765 43210",
+    "business": {
+      "email": "hello@paudru.com",
+      "phone": "+91 98765 43210",
+      "address": "Mumbai, India"
+    }
+  }
+}
