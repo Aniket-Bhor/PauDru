@@ -1112,6 +1112,11 @@ function bindEvents() {
         body: JSON.stringify(content),
       });
       clearDirty();
+      if ('BroadcastChannel' in window) {
+        const bc = new BroadcastChannel('paudru_reload');
+        bc.postMessage({ type: 'reload' });
+        bc.close();
+      }
       statusMsg = { type: 'success', text: 'Saved! Open website tabs have been updated.' };
       renderApp();
     } catch (err) {

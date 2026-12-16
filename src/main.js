@@ -144,6 +144,14 @@ async function bootstrap() {
         // ignore
       }
     };
+    es.onerror = () => es.close();
+  }
+
+  if ('BroadcastChannel' in window) {
+    const bc = new BroadcastChannel('paudru_reload');
+    bc.onmessage = (event) => {
+      if (event.data?.type === 'reload') window.location.reload();
+    };
   }
 }
 
