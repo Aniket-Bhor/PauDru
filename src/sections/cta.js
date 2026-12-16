@@ -1,6 +1,6 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { esc, hasText } from '../utils/dom.js';
+import { esc, hasText, hexToRgb } from '../utils/dom.js';
 
 function getSocialSvg(platform) {
   switch ((platform || '').toLowerCase()) {
@@ -179,6 +179,7 @@ export function initCTA(data = {}, ctx = {}) {
       size: 1.4 + (i % 3) * 0.6,
     }));
 
+    const goldRgb = hexToRgb(ctx.theme?.gold, '253, 185, 19');
     const renderSparkles = () => {
       if (!isVisible) return;
       c.clearRect(0, 0, w, h);
@@ -189,7 +190,7 @@ export function initCTA(data = {}, ctx = {}) {
         const x = w / 2 + Math.cos(t) * (w * 0.42);
         const y = h / 2 + Math.sin(t) * (h * 0.34);
         const alpha = 0.25 + 0.65 * (0.5 + 0.5 * Math.sin(t * 2));
-        c.fillStyle = `rgba(253, 185, 19, ${alpha.toFixed(3)})`;
+        c.fillStyle = `rgba(${goldRgb}, ${alpha.toFixed(3)})`;
         c.beginPath();
         c.arc(x, y, sp.size, 0, Math.PI * 2);
         c.fill();

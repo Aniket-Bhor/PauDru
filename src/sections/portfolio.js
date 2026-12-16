@@ -210,11 +210,11 @@ export function initPortfolio(data = {}, ctx = {}) {
       strokeDashoffset: 0,
       duration: 0.9,
       ease: 'power3.out',
-      scrollTrigger: { trigger: section, start: 'top 72%', once: true },
+      scrollTrigger: { trigger: section, start: 'top 85%', once: true },
     });
   }
 
-  const tl = gsap.timeline({ scrollTrigger: { trigger: section, start: 'top 68%', once: true } });
+  const tl = gsap.timeline({ scrollTrigger: { trigger: section, start: 'top 85%', once: true } });
   const featEl = section.querySelector('.portfolio-featured-wrap');
   const stackEls = section.querySelectorAll('.portfolio-stack-item');
   if (featEl) tl.from(featEl, { y: 44, opacity: 0, duration: 0.8, ease: 'power3.out' });

@@ -188,7 +188,7 @@ export function initServices(data = {}, ctx = {}) {
       duration: 0.75,
       stagger: 0.1,
       ease: 'power3.out',
-      scrollTrigger: { trigger: section, start: 'top 72%', once: true },
+      scrollTrigger: { trigger: section, start: 'top 85%', once: true },
     });
   }
 

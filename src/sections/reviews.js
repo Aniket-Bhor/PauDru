@@ -158,7 +158,7 @@ export function initReviews(data = {}, ctx = {}) {
     duration: 0.75,
     stagger: 0.14,
     ease: 'power3.out',
-    scrollTrigger: { trigger: section, start: 'top 72%', once: true },
+    scrollTrigger: { trigger: section, start: 'top 85%', once: true },
   });
 
   const starEls = section.querySelectorAll('.review-star');
@@ -169,7 +169,7 @@ export function initReviews(data = {}, ctx = {}) {
       duration: 0.4,
       stagger: 0.04,
       ease: 'back.out(1.7)',
-      scrollTrigger: { trigger: section, start: 'top 70%', once: true },
+      scrollTrigger: { trigger: section, start: 'top 85%', once: true },
     });
   }
 

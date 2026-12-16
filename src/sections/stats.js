@@ -1,6 +1,6 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { esc, hasText } from '../utils/dom.js';
+import { esc, hasText, hexToRgb } from '../utils/dom.js';
 
 function getStatIcon(type) {
   switch (type) {
@@ -138,6 +138,9 @@ export function initStats(data = {}, ctx = {}) {
     resize();
     window.addEventListener('resize', resize, { passive: true });
 
+    const goldRgb = hexToRgb(ctx.theme?.gold, '253, 185, 19');
+    const whiteRgb = hexToRgb(ctx.theme?.white, '255, 255, 255');
+
     const draw = () => {
       if (!isVisible) return;
       c.clearRect(0, 0, width, height);
@@ -146,7 +149,7 @@ export function initStats(data = {}, ctx = {}) {
         for (const s of stars) {
           s.phase += s.speed;
           const alpha = 0.2 + 0.6 * (0.5 + 0.5 * Math.sin(s.phase));
-          c.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+          c.fillStyle = `rgba(${whiteRgb}, ${alpha.toFixed(3)})`;
           c.beginPath();
           c.arc(s.x * width, s.y * height, s.r, 0, Math.PI * 2);
           c.fill();
@@ -159,7 +162,7 @@ export function initStats(data = {}, ctx = {}) {
           p.y += p.vy;
           if (p.x > 1.05) p.x = -0.05;
           if (p.y < 0 || p.y > 1) p.vy *= -1;
-          c.fillStyle = `rgba(253, 185, 19, ${p.alpha})`;
+          c.fillStyle = `rgba(${goldRgb}, ${p.alpha})`;
           c.beginPath();
           c.arc(p.x * width, p.y * height, p.size, 0, Math.PI * 2);
           c.fill();
@@ -201,13 +204,13 @@ export function initStats(data = {}, ctx = {}) {
       duration: 0.7,
       stagger: 0.12,
       ease: 'power3.out',
-      scrollTrigger: { trigger: section, start: 'top 75%', once: true },
+      scrollTrigger: { trigger: section, start: 'top 85%', once: true },
     });
   }
 
   ScrollTrigger.create({
     trigger: section,
-    start: 'top 75%',
+    start: 'top 85%',
     once: true,
     onEnter: () => {
       numberEls.forEach((el) => {

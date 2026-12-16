@@ -133,6 +133,7 @@ async function bootstrap() {
   });
 
   ScrollTrigger.refresh();
+  window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
 
   if ('EventSource' in window) {
     const es = new EventSource('/api/events');
